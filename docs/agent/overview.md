@@ -16,8 +16,9 @@ install on your servers.
   is multiplexed over that one encrypted connection.
 - Nothing connects **to** your server. There are no inbound ports, and you never expose
   your IP directly — AuraNode sits behind Cloudflare.
-- Identity is the **agent token** (`ant_…`). One token maps to one server; the backend
-  accepts a single live connection per agent and closes any stale one.
+- Identity is a long-lived, rotatable **agent token** (`ant_…`). One token maps to one
+  server; the backend accepts a single live connection per agent and closes any stale one.
+  The value is stored root-only on the server and should be treated like a password.
 
 There is **no SSH** anywhere in the flow — the agent does not use SSH inbound or outbound.
 

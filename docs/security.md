@@ -6,8 +6,8 @@ sidebar_label: Security
 
 # Security model
 
-AuraNode is designed around a simple principle: **there is nothing central to steal, and the
-agent runs with the least privilege possible.**
+AuraNode is designed around a simple principle: **reduce every credential's scope and run
+the agent with the least privilege possible.**
 
 ## Agent‑first, no stored credentials
 
@@ -15,8 +15,10 @@ agent runs with the least privilege possible.**
   all.
 - The agent connects **outbound** from each server, so there are no inbound ports and your
   server IP is never exposed directly (Cloudflare sits at the edge).
-- Identity is a rotatable **agent token**; the backend accepts a single live connection per
-  agent.
+- Identity is a rotatable, long-lived **agent token**; the backend accepts a single live
+  connection per agent. The installer reads a new token silently from the terminal and
+  persists it in a root-only (`0600`) environment file. Rotate it immediately if it is ever
+  copied into shell history, logs, tickets or chat.
 
 ## Least privilege on the host
 

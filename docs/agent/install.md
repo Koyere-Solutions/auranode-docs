@@ -6,16 +6,26 @@ sidebar_label: Install
 
 # Install the agent
 
-You need a server token. In the panel, go to **Servers → Add server**; you'll get a
-one‑time token that looks like `ant_…`.
+You need a server credential. In the panel, go to **Servers → Add server**; you'll get a
+token that looks like `ant_…`.
+
+The value may only be displayed while you add the server, but it is **not a single-use
+token**. The agent stores it and uses it to authenticate until you rotate the credential or
+delete the server. Treat it like a password: do not paste it into a shell command, ticket,
+chat message or log.
 
 ## One‑line install
 
 Run this on the server, as root:
 
 ```bash
-curl -fsSL https://get.auranode.app/agent | AURANODE_TOKEN=ant_xxx sudo -E bash
+curl -fsSL https://get.auranode.app/agent | sudo bash
 ```
+
+The installer prompts for the credential through `/dev/tty` with echo disabled. This keeps
+the value out of shell history, process arguments and the downloaded script's standard
+input. For unattended automation, inject `AURANODE_TOKEN` from your secret manager; do not
+store a literal token in the job definition or repository.
 
 The installer:
 
@@ -29,9 +39,10 @@ The installer:
 
 The server should appear in your panel within a few seconds.
 
-:::note Why `sudo -E`
-`-E` preserves the `AURANODE_TOKEN` environment variable through `sudo`. Without it the
-installer can't read the token.
+:::warning If a token was exposed
+Rotate it in the panel, update `/etc/auranode/agent.env` with the replacement using a
+root-only editor, and restart `auranode-agent`. Removing it from shell history does not make
+an already exposed credential safe again.
 :::
 
 ## What gets installed
@@ -50,7 +61,7 @@ By default the installer picks the latest release. To install a specific version
 
 ```bash
 curl -fsSL https://get.auranode.app/agent | \
-  AURANODE_TOKEN=ant_xxx AURANODE_AGENT_VERSION=v1.8.0 sudo -E bash
+  AURANODE_AGENT_VERSION=v1.13.2 sudo -E bash
 ```
 
 ## Verify it's running

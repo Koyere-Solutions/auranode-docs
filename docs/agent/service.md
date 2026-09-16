@@ -75,5 +75,7 @@ AURANODE_BACKEND_URL=wss://api.auranode.app/ws/agent
 AURANODE_DB_PATH=/var/lib/auranode/buffer.db
 ```
 
-The token is readable by root and the `auranode` group only. You normally never edit this
-file by hand — the installer manages it, and reuses the stored token on updates.
+With mode `600`, the token is readable by **root only**. `systemd` reads the environment
+file while starting the service and then runs the agent as the unprivileged `auranode`
+user. You normally never edit this file by hand — the installer manages it and reuses the
+stored credential on updates.

@@ -73,8 +73,8 @@ Work through this checklist on the server:
 3. **The clock is roughly correct.** A large time skew breaks the TLS handshake. Check with
    `timedatectl` and enable NTP if needed.
 4. **The token is still valid.** If the agent's token was rotated or the server was deleted
-   from the panel, re‑install the agent to register a fresh token. See
-   [Installing the agent](/agent/install).
+   from the panel, obtain the replacement credential from the panel, re-run the installer
+   and enter it at the silent prompt. See [Installing the agent](/agent/install).
 
 ## Updating the agent
 

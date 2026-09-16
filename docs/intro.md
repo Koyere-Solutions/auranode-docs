@@ -19,7 +19,7 @@ inbound ports to open and no SSH credentials to hand over**.
 ## How it works
 
 1. **Create an account** at [panel.auranode.app](https://panel.auranode.app) and add a
-   server. You get an install command with a one‑time agent token.
+   server. You get a rotatable server credential for the agent.
 2. **Install the agent** (one command). It registers, then keeps a single outbound
    WebSocket connection to `api.auranode.app`.
 3. **Operate from the panel** — metrics and logs stream in; you can run commands, open a
@@ -27,8 +27,8 @@ inbound ports to open and no SSH credentials to hand over**.
    infrastructure.
 
 ```bash
-# On the server (replace the token with the one from your panel):
-curl -fsSL https://get.auranode.app/agent | AURANODE_TOKEN=ant_xxx sudo -E bash
+# On the server; the installer asks for the credential without echoing it:
+curl -fsSL https://get.auranode.app/agent | sudo bash
 ```
 
 The server appears in your panel within a few seconds.
