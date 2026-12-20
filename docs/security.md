@@ -43,8 +43,8 @@ the agent with the least privilege possible.**
 
 - Terminal sessions are recorded and key actions are logged for traceability.
 - The **agent and CLI are open source** — you can read every line before installing:
-  [auranode-agent](https://github.com/koyere/auranode-agent) ·
-  [auranode-cli](https://github.com/koyere/auranode-cli).
+  [auranode-agent](https://github.com/Koyere-Solutions/auranode-agent) ·
+  [auranode-cli](https://github.com/Koyere-Solutions/auranode-cli).
 
 ## Responsible disclosure
 

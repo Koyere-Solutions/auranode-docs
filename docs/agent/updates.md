@@ -28,7 +28,7 @@ stay in control of when binaries change — re‑run the installer to apply an u
 ## Releases & integrity
 
 - Releases are published on GitHub at
-  [koyere/auranode-agent](https://github.com/koyere/auranode-agent/releases) with
+  [Koyere-Solutions/auranode-agent](https://github.com/Koyere-Solutions/auranode-agent/releases) with
   `linux_amd64` / `arm64` / `armv7` tarballs and a `checksums.txt`.
 - The installer always verifies the binary's **SHA‑256** against `checksums.txt` before
   installing. A mismatch aborts the install.

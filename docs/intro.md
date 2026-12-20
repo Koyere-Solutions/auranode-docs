@@ -53,6 +53,6 @@ The server appears in your panel within a few seconds.
 
 :::tip Open source
 The agent and CLI are open source — audit every line before installing:
-[auranode-agent](https://github.com/koyere/auranode-agent) ·
-[auranode-cli](https://github.com/koyere/auranode-cli).
+[auranode-agent](https://github.com/Koyere-Solutions/auranode-agent) ·
+[auranode-cli](https://github.com/Koyere-Solutions/auranode-cli).
 :::

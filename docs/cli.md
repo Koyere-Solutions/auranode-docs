@@ -8,13 +8,13 @@ sidebar_label: CLI
 
 The `auranode` CLI drives your fleet from a terminal — list servers, run commands, open
 tunnels, and script AuraNode into CI/CD. It is open source:
-[koyere/auranode-cli](https://github.com/koyere/auranode-cli).
+[Koyere-Solutions/auranode-cli](https://github.com/Koyere-Solutions/auranode-cli).
 
 ## Install
 
 ```bash
 # Verifies the binary's SHA-256 and installs the latest release
-curl -fsSL https://raw.githubusercontent.com/koyere/auranode-cli/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Koyere-Solutions/auranode-cli/main/install.sh | bash
 ```
 
 Or with Go:

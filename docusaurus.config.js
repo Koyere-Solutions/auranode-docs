@@ -38,7 +38,7 @@ const config = {
           // Serve the docs at the site root (docs.auranode.app/...).
           routeBasePath: '/',
           sidebarPath: './sidebars.js',
-          editUrl: 'https://github.com/koyere/auranode-docs/tree/main/',
+          editUrl: 'https://github.com/Koyere-Solutions/auranode-docs/tree/main/',
         },
         blog: false,
         theme: {
@@ -75,7 +75,7 @@ const config = {
           {href: 'https://auranode.app', label: 'Website', position: 'right'},
           {href: 'https://panel.auranode.app', label: 'Panel', position: 'right'},
           {
-            href: 'https://github.com/koyere/auranode-agent',
+            href: 'https://github.com/Koyere-Solutions/auranode-agent',
             label: 'GitHub',
             position: 'right',
           },
@@ -96,8 +96,8 @@ const config = {
           {
             title: 'Open source',
             items: [
-              {label: 'Agent on GitHub', href: 'https://github.com/koyere/auranode-agent'},
-              {label: 'CLI on GitHub', href: 'https://github.com/koyere/auranode-cli'},
+              {label: 'Agent on GitHub', href: 'https://github.com/Koyere-Solutions/auranode-agent'},
+              {label: 'CLI on GitHub', href: 'https://github.com/Koyere-Solutions/auranode-cli'},
             ],
           },
           {
